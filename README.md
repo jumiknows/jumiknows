@@ -15,7 +15,7 @@
 <br>
 <br>
 <p align="center">
-Last refresh: Monday, 30 November, 21:13 GMT-8
+Last refresh: Tuesday, 1 December, 16:30 GMT-8
 </p>
 </div>
 
